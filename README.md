@@ -5,8 +5,8 @@ A 10-slide interactive HTML pitch deck for **RajTech BD Limited**, designed as a
 ## Slides Overview
 
 1. **Company Introduction** — Overview, positioning, and engineering focus
-2. **Our Services** — 8 core software, SaaS, AI, web, API, e-commerce, IoT/Digital Twin & enterprise automation capabilities
-3. **From Idea to Product** — 6-stage journey from problem discovery to deployment
+2. **Our Services** — 8 core software, SaaS, AI, web, API, e-commerce, IoT/Digital Twin & mobile app capabilities
+3. **From Idea to Product** — 6-stage journey from business identification to deployment
 4. **Our Complete Working Process** — Interactive 14-step end-to-end client workflow
 5. **Requirement Analysis & Project Planning** — Pre-development scoping, stack selection, milestones & communication
 6. **UI/UX Design & Development** — Wireframes, prototypes, full-stack build, DB & API integration
